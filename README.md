@@ -1,5 +1,15 @@
 # E-Commerce Marketing Analytics Dashboard
 
+## Executive Summary
+
+This analysis reveals that marketing performance is highly uneven across channels and campaign objectives.
+
+- Reactivation campaigns are the strongest revenue driver
+- Affiliate and Paid Search deliver the highest return
+- Social campaigns underperform significantly despite investment
+
+These findings suggest that reallocating marketing budget toward high-performing channels could significantly improve overall ROI.
+
 ## Project Overview
 
 This project analyzes e-commerce revenue performance and marketing campaign effectiveness using an interactive Power BI dashboard.
@@ -157,6 +167,16 @@ Based on the analysis, several recommendations can be proposed:
 2. Prioritize **Affiliate and Paid Search channels**, which contribute the largest share of marketing-driven revenue.
 3. Re-evaluate the performance of **Social campaigns**, which currently produce lower revenue.
 4. Continue using the **uplift prediction model** for campaign targeting, as higher predicted uplift correlates with higher revenue outcomes.
+
+---
+
+# Business Impact
+
+If these recommendations are implemented:
+
+- Marketing ROI can be improved by focusing on high-performing channels
+- Customer retention strategies can drive higher revenue at lower cost
+- Inefficient ad spend (e.g., Social campaigns) can be reduced or optimized
 
 ---
 
